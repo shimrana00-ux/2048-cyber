@@ -2,8 +2,6 @@
 
 5x5 board with firewall blockers.
 
-Built by Shimran Alam with Gemini Canvas. Live and playable.
-
-Play: https://share.gemini.google/PQskdOu7ThrQ
+By Shimran Alam.
 
 ![2048 // CYBER demo](demo.svg)
